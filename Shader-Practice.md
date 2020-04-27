@@ -1,13 +1,13 @@
 ## Basic
-<img src="https://github.com/R2Road/cocos2dx_playground/blob/master/wiki/shader_practice_basic.png" width=30% height=30%>
+<img src="https://github.com/R2Road/cocos2dx_playground/blob/master/wiki/shader_practice_basic.png" width=50% height=50%>
 </img>
 
 
 ## GL Uniform List
-<img src="https://github.com/R2Road/cocos2dx_playground/blob/master/wiki/shader_practice_gluniformlist.png" width=30% height=30%>
+<img src="https://github.com/R2Road/cocos2dx_playground/blob/master/wiki/shader_practice_gluniformlist.png" width=50% height=50%>
 </img>
 
 
 ## Simple Test
-<img src="https://github.com/R2Road/cocos2dx_playground/blob/master/wiki/shader_practice_simpletest.png" width=30% height=30%>
+<img src="https://github.com/R2Road/cocos2dx_playground/blob/master/wiki/shader_practice_simpletest.png" width=50% height=50%>
 </img>
