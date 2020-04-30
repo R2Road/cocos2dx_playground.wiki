@@ -9,5 +9,5 @@
 
 
 ## Simple Test
-<img src="https://github.com/R2Road/cocos2dx_playground/blob/master/wiki/shader_practice_simpletest.png" width=70% height=70%>
+<img src="https://github.com/R2Road/cocos2dx_playground/blob/master/wiki/shader_practice_simpletest.gif" width=70% height=70%>
 </img>
