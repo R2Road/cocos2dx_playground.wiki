@@ -5,7 +5,7 @@ Welcome to the cocos2dx_playground wiki!
   - typetype
   - clickclick
   - path finder
-  - mole
+  - [Mole](https://github.com/R2Road/cocos2dx_playground/wiki/Step-:-Mole)
   - rain of chaos( in progress )
   - defender( to do )
   
