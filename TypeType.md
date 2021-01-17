@@ -1,5 +1,5 @@
 ## Root
-<img src="https://github.com/R2Road/cocos2dx_playground/blob/master/wiki/step_typetype_root.png" width=100% height=100%>
+<img src="https://github.com/R2Road/cocos2dx_playground/blob/master/wiki/step_typetype_rootscene.png" width=100% height=100%>
 </img>
 
 ## Movie for All Step
