@@ -35,7 +35,6 @@ public:
 		return ret;
 	}
 
-public:
 	void update( float time ) override
 	{
 		ActionInstant::update( time );
